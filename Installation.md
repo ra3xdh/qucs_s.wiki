@@ -21,3 +21,11 @@ Windows installer contains both Qucs-S and Ngspice binaries. Launch the `exe` an
 Windows portable package could be downloaded as zipped distribution. Unpack and launch `qucs-s.exe` from `bin` subdirectory. Ngspice requires a separate installation. The Windows portable package file name has the following pattern:
 
 * `qucs_s_win64_portable_24_3_0.zip` 64-bit (x86_64) portable Windows version;
+
+## MacOS
+
+Use homebrew to install Qucs-S. Run below command to install latest Qucs-S.
+
+~~~
+brew install --cask ra3xdh/qucs-s/qucs-s@nightly 
+~~~
