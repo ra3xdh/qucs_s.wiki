@@ -1,0 +1,23 @@
+# Installation instructions
+
+## Source code
+
+Download the source code file `qucs-s-24.1.1.tar.gz` and build it with `cmake` to try new Qucs-S. 
+
+## Linux
+
+*  DEB and RPM packages for Debian, Ubuntu, Fedora, openSUSE generated with OBS. Find the repository and installation instructions for your distribution here: https://software.opensuse.org/download.html?project=home%3Ara3xdh&package=qucs-s
+* The package for Arch is available in AUR: https://aur.archlinux.org/packages/qucs-s
+* AppImage for non-mentioned Linux distributions is attached at the end of the release page
+
+## Windows installer
+
+Windows installer contains both Qucs-S and Ngspice binaries. Launch the `exe` and follow instructions to install Qucs-S. The installer file name has the following pattern:
+
+* `qucs_s_24_3_0_setup.exe` 64-bit (x86_64) Windows installer including Ngspice
+
+## Windows portable
+
+Windows portable package could be downloaded as zipped distribution. Unpack and launch `qucs-s.exe` from `bin` subdirectory. Ngspice requires a separate installation. The Windows portable package file name has the following pattern:
+
+* `qucs_s_win64_portable_24_3_0.zip` 64-bit (x86_64) portable Windows version;
