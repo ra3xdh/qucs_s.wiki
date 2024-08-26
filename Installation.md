@@ -2,7 +2,11 @@
 
 ## Source code
 
-Download the source code file `qucs-s-24.1.1.tar.gz` and build it with `cmake` to try new Qucs-S. 
+Download the source code file `qucs-s-24.1.1.tar.gz` and build it with `cmake` to try new Qucs-S. Install the necessary dependencies before the build. Here is the command to install the dependencies for Debian/Ubuntu:
+
+~~~
+sudo apt-get install cmake flex bison gperf dos2unix build-essential qt6-base-dev qt6-tools-dev qt6-tools-dev-tools libglx-dev linguist-qt6 qt6-l10n-tools libqt6svg6-dev libgl1-mesa-dev
+~~~
 
 ## Linux
 
