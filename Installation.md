@@ -33,3 +33,5 @@ Use homebrew to install Qucs-S. Run below command to install latest Qucs-S.
 ~~~
 brew install --cask ra3xdh/qucs-s/qucs-s@nightly 
 ~~~
+
+The DMG packages for both ARM and Intel architectures could be downloaded from the release page.
