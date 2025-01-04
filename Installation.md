@@ -39,6 +39,8 @@ Windows portable package could be downloaded as zipped distribution. Unpack and 
 
 * `qucs_s_win64_portable_24_3_0.zip` 64-bit (x86_64) portable Windows version;
 
+The Qt6 releases (version >= 24.3.0) don't support Windows 7. Use the releases < 24.3.0 if you need to run Qucs-S on this platform.  
+
 ## MacOS
 
 Use homebrew to install Qucs-S. Run below command to install latest Qucs-S.
