@@ -30,7 +30,7 @@ Many open microelectronics PDKs like Google Skywater 130nm or IHP Open PDK recom
 
 These tasks don't directly affect the circuit simulation or application GUI appearance, but allow to improve the code readability and simplify the maintenance. 
 
-* Keep the synchronization with modern C++ features. A large part of Qucs-S code was designed for C++98. It would benefit from using new features introduced in C++ >= 11.
+* Keep the synchronization with modern C++ features. A large part of Qucs-S code was designed for C++98. It would benefit from using new features introduced in C++ >= 11. See [#1266](https://github.com/ra3xdh/qucs_s/pull/1266)
 * Migrate hardcoded C++ devices to XML: https://github.com/ra3xdh/qucs_s/issues/1047 This will allow to add new devices without C++ programming
 * Get rid of Qt3 wrappers (mainly Q3PtrList). The code still use a shim for Q3PtrList. It works fine, but this code is not a good. See [#748](https://github.com/ra3xdh/qucs_s/issues/748) 
 
