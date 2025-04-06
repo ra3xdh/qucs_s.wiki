@@ -18,6 +18,7 @@ Another key feature of Qucs-S is advanced RF simulation. Not all RF analysis cou
 * Improve SPICE compatibility of files format converter Qucsconv
 * Extent existing transmission lines models: [#16](https://github.com/ra3xdh/qucsator_rf/pull/16)
 * Fix reported problems with S-parameter simulation convergence: [#37](https://github.com/ra3xdh/qucsator_rf/issues/37) [#32](https://github.com/ra3xdh/qucsator_rf/issues/32)
+* Switch QucsatorRF from ADMS to OSDI interface for Verilog-A models integration
 
 # OpenEMS integration
 
