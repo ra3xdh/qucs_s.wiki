@@ -10,13 +10,14 @@ The support of SPICE models is a critical point for engineering application of c
 * Keep the continuous synchronization of Qucs-S GUI and Ngspice backend new features [#867](https://github.com/ra3xdh/qucs_s/issues/867)
 * Extent the component libraries with new SPICE models [#1160](https://github.com/ra3xdh/qucs_s/issues/1160) [#1251](https://github.com/ra3xdh/qucs_s/issues/1251) and other 
 
-# RF simulation
+# RF simulation and QucsatorRF
 
 Another key feature of Qucs-S is advanced RF simulation. Not all RF analysis could be implemented using the SPICE backend. The QucsatorRF https://github.com/ra3xdh/qucsator_rf/ serves to fill this gap. This is a specialized simulation backend for RF and microwave devices. The following extentions could be implemented for QucsatorRF
 
 * Provide continuous maintenance of QucsatorRF source to ensure it compiles with modern C++ compilers
 * Improve SPICE compatibility of files format converter Qucsconv
-* Extent existing transmission lines models: https://github.com/ra3xdh/qucsator_rf/pull/16
+* Extent existing transmission lines models: [#16](https://github.com/ra3xdh/qucsator_rf/pull/16)
+* Fix reported problems with S-parameter simulation convergence: [#37](https://github.com/ra3xdh/qucsator_rf/issues/37) [#32](https://github.com/ra3xdh/qucsator_rf/issues/32)
 
 # OpenEMS integration
 
