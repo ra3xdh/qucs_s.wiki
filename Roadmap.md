@@ -22,7 +22,7 @@ Another key feature of Qucs-S is advanced RF simulation. Not all RF analysis cou
 
 # Model extraction
 
-SPICE models extraction for primitive devices (BJT, MOSFET, JFET) is very important for proper circuit simulation. The SPICE models must be extracted from the I-V curves measurement. Currently there is no open-source software for SPICE models extraction. The abandonware MicroCAP package has a *Model* tool for SPICE models extraction for semiconductor devices. I propose to develop an utility that will act similar to this proprietary tool.
+This is another long term task. SPICE models extraction for primitive devices (BJT, MOSFET, JFET) is very important for proper circuit simulation. The SPICE models must be extracted from the I-V curves measurement. Currently there is no open-source software for SPICE models extraction. The abandonware MicroCAP package has a *Model* tool for SPICE models extraction for semiconductor devices. I propose to develop an utility that will act similar to this proprietary tool.
 
 * Import CSV measurement IV-curve data
 * Tune model properties to perform simulated and measured IV-curve fitting
