@@ -20,6 +20,18 @@ Another key feature of Qucs-S is advanced RF simulation. Not all RF analysis cou
 * Fix reported problems with S-parameter simulation convergence: [#37](https://github.com/ra3xdh/qucsator_rf/issues/37) [#32](https://github.com/ra3xdh/qucsator_rf/issues/32)
 * Switch QucsatorRF from ADMS to OSDI interface for Verilog-A models integration
 
+# Model extraction
+
+SPICE models extraction for primitive devices (BJT, MOSFET, JFET) is very important for proper circuit simulation. The SPICE models must be extracted from the I-V curves measurement. Currently there is no open-source software for SPICE models extraction. The abandonware MicroCAP package has a *Model* tool for SPICE models extraction for semiconductor devices. I propose to develop an utility that will act similar to this proprietary tool.
+
+* Import CSV measurement IV-curve data
+* Tune model properties to perform simulated and measured IV-curve fitting
+* Automatic optimization of model properties
+* Generate SPICE modelcard
+
+![image](https://github.com/user-attachments/assets/bfd80f3b-ec89-4a9a-b0f8-2253fc141f2c)
+
+
 # OpenEMS integration
 
 OpenEMS is a free electromagnetic simulator. It would be an excellent to add a sort of OpenEMS integration with Qucs-S GUI. It is a task for the far future. 
