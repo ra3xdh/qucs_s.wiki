@@ -23,6 +23,7 @@ make install
 
 ## Linux
 
+* Qucs-S is packaged by many Linux distributions including Arch, Fedora, AltLinux, Guix, NixOS. Check this link for your repository support: https://repology.org/project/qucs-s/versions Then follow the instructions of the distribution package manager to install the binaries. 
 *  DEB and RPM packages for Debian, Ubuntu, Fedora, openSUSE generated with OBS. Find the repository and installation instructions for your distribution here: https://software.opensuse.org/download.html?project=home%3Ara3xdh&package=qucs-s
 * The package for Arch is available in AUR: https://aur.archlinux.org/packages/qucs-s
 * AppImage for non-mentioned Linux distributions is attached at the end of the release page
